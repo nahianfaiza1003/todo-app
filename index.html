@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>To-DO List</h1>
+        <p> Completed Tasks: <span id="completed-count">0</span></p>
+ 
+    <form id="task-form">
+          <input
+        type="text"
+        id="task-input"
+        placeholder="Enter a new task"
+          >
+     <button type="submit">Add Task</button>
+        <p id="error-message"></p>
+        <p id="loading">Loading tasks...</p>
+        <ul id="task-list"></ul>
+        <p id="empty-state"></p>
+    </form>  
+    </div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
